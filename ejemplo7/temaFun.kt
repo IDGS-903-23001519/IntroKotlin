@@ -12,3 +12,16 @@ fun mostrarMayor(v1: Int, v2: Int, v3: Int){
 
 }
 
+fun main(){
+    print("Ingrese primer valor:")
+    val valor1 = readln().toInt()
+    print("Ingrese segundo valor:")
+    val valor2 = readln().toInt()
+    print("Ingrese tercer valor:")
+    val valor3 = readln().toInt()
+    mostrarMayor(valor1,valor2, valor3)
+}
+
+
+
+
